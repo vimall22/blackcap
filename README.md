@@ -61,6 +61,8 @@ Blackcap checks for a new version once a day. When there is one, the notch tells
 
 It restarts in a few seconds, keeping your settings and permissions. You can also click **Check for Updates…** in the menu bar.
 
+Every update is signed with Blackcap's EdDSA key, and Sparkle checks that signature before it installs anything.
+
 ## Privacy
 
 Blackcap collects nothing. It goes online for four things:
@@ -81,6 +83,10 @@ Your clipboard history stays in memory and is never saved.
 
 Photos from the camera mirror are in `Pictures/Blackcap`.
 
+## How it's built
+
+A native macOS app in Swift and SwiftUI, with [Sparkle](https://sparkle-project.org) for signed updates. The source is in a private repository; I'm happy to walk through it on a call.
+
 ---
 
-Made by Vimall for friends. Something not working? Message me. Blackcap isn't affiliated with Apple, Spotify, Anthropic or Cleve AI.
+Made by [Vimallnath Kathirasan](https://github.com/vimall22). Something not working? [Open an issue](https://github.com/vimall22/blackcap/issues). Blackcap isn't affiliated with Apple, Spotify, Anthropic or Cleve AI.
